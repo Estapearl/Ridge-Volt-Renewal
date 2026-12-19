@@ -6,7 +6,7 @@
 
 <p align="center"><i>A long-standing customer was ready to walk away after an ice storm. Ninety days later, it renewed early and grew its account.</i></p>
 
-<p align="center">By Akanro · Customer Success Portfolio, Project 2</p>
+<p align="center">By Kasham · Customer Success Manager.2</p>
 
 <h2>The Customer and the Challenge</h2>
 <p align="justify">Ridge Electric Cooperative supplies power to about 22,000 homes, ranches and small businesses across nine rural counties in Kansas. For twelve years, it had used Volt's outage-mapping software, which holds a digital map of every power line, pole and transformer Ridge owns. When the power goes out, the software uses that map to work out where the fault is, so crews can drive straight to it. In this fictional case study, Kasham Bature is Volt's Customer Success Manager. Kasham took over the account six weeks before an ice storm left 9,000 of Ridge's members without power for four days. The map turned out to be badly out of date, crews were sent to the wrong places, and some families were told their power was back while they were still sitting in cold homes. A week later, Ridge's General Manager was talking to a competitor offering a 20% lower price, and the renewal was due to go to his board in two months. The whole story is told in the <a href="Ridge-Final-Presentation.pdf">final presentation</a>.</p>
